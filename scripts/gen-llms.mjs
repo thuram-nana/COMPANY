@@ -2,15 +2,17 @@
 import { readFileSync, writeFileSync } from "fs";
 import { fileURLToPath } from "url";
 import { dirname, join } from "path";
+import { statusLabel } from "../src/data/strings.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, "..");
 const facts = JSON.parse(readFileSync(join(ROOT, "src/data/facts.json"), "utf8"));
 const O = facts.org;
+const statusText = (s) => statusLabel(s, "en").toLowerCase();
 
 function short() {
   const sys = facts.systems.map((s) =>
-    `- [${s.name}](${O.url}/systems/${s.slug}/): ${s.en.tagline}. Status: ${s.status}. Source code: kept strictly private.`
+    `- [${s.name}](${O.url}/systems/${s.slug}/): ${s.en.tagline}. Status: ${statusText(s.status)}. Source code: kept strictly private.`
   ).join("\n");
   return `# SIGIL SARL
 
@@ -73,7 +75,7 @@ function full() {
   let s = short();
   s += `\n## System detail\n\n`;
   for (const sys of facts.systems) {
-    s += `### ${sys.name}\n\n${sys.en.answer}\n\nStandards: ${sys.en.standards.join(", ")}. Status: ${sys.status}. Source code: kept strictly private.\n\n`;
+    s += `### ${sys.name}\n\n${sys.en.answer}\n\nStandards: ${sys.en.standards.join(", ")}. Status: ${statusText(sys.status)}. Source code: kept strictly private.\n\n`;
   }
   s += `## Record\n\n`;
   for (const r of facts.record) {
