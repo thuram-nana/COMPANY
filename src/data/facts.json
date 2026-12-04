@@ -125,7 +125,7 @@
     {
       "slug": "recor",
       "name": "RÉCOR",
-      "status": "pre-deployment",
+      "status": "deployment-in-preparation",
       "category": "GovernmentApplication",
       "code_visibility": "private",
       "en": {

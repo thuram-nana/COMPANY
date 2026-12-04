@@ -71,7 +71,7 @@
    {
     "h": "What we do not claim",
     "paras": [
-     "The limits of this page are as deliberate as its claims. There is no certification programme for BODS conformance — no body issues a \"BODS-certified\" badge — so RÉCOR's alignment is self-declared, as every vendor's must honestly be. What can be offered instead is examinable: a published export profile, an open schema to validate against, and a dated demonstration. RÉCOR is pre-deployment; it has no customers, deployments, or pilots to report, and this page reports none.",
+     "The limits of this page are as deliberate as its claims. There is no certification programme for BODS conformance — no body issues a \"BODS-certified\" badge — so RÉCOR's alignment is self-declared, as every vendor's must honestly be. What can be offered instead is examinable: a published export profile, an open schema to validate against, and a dated demonstration. RÉCOR’s deployment is in preparation, and RÉCOR has no customers, deployments, or pilots to report yet; this page reports none.",
      "That restraint is not modesty; it is method. A company proposing to operate an institution's memory should be legible in the same way it asks ownership to be. How SIGIL makes and bounds its claims is set out in the <a href=\"/doctrine/\">doctrine</a>, and the wider context of this work sits with the rest of our <a href=\"/regtech-cameroon/\">governance-infrastructure practice</a>."
     ]
    }
@@ -163,7 +163,7 @@
    {
     "h": "Ce que nous ne prétendons pas",
     "paras": [
-     "Les limites de cette page sont aussi délibérées que ses affirmations. Il n’existe pas de programme de certification de la conformité à BODS — aucun organisme ne délivre de label « certifié BODS » —, si bien que l’alignement de RÉCOR est auto-déclaré, comme doit honnêtement l’être celui de tout fournisseur. Ce qui peut être offert à la place est examinable : un profil d’export publié, un schéma ouvert contre lequel valider, une démonstration datée. RÉCOR est en pré-déploiement ; il n’a ni clients, ni déploiements, ni pilotes à rapporter, et cette page n’en rapporte aucun.",
+     "Les limites de cette page sont aussi délibérées que ses affirmations. Il n’existe pas de programme de certification de la conformité à BODS — aucun organisme ne délivre de label « certifié BODS » —, si bien que l’alignement de RÉCOR est auto-déclaré, comme doit honnêtement l’être celui de tout fournisseur. Ce qui peut être offert à la place est examinable : un profil d’export publié, un schéma ouvert contre lequel valider, une démonstration datée. Le déploiement de RÉCOR est en préparation, et RÉCOR n’a encore ni clients, ni déploiements, ni pilotes à rapporter ; cette page n’en rapporte aucun.",
      "Cette retenue n’est pas de la modestie ; c’est une méthode. Une entreprise qui propose d’opérer la mémoire d’une institution doit être lisible de la même manière qu’elle demande à la propriété de l’être. La façon dont SIGIL formule et borne ses affirmations est exposée dans la <a href=\"/fr/methode/\">méthode</a>, et le contexte plus large de ce travail se trouve dans notre <a href=\"/fr/regtech-cameroun/\">pratique d’infrastructure de gouvernance</a>."
     ]
    }

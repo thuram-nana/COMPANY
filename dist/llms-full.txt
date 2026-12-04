@@ -5,7 +5,7 @@
 ## Systems
 
 - [VIGIL](https://sigilsovereign.com/systems/vigil/): Governed cybersecurity and evidence platform. Status: pilot. Source code: kept strictly private.
-- [RÉCOR](https://sigilsovereign.com/systems/recor/): Sovereign beneficial-ownership registry. Status: pre-deployment. Source code: kept strictly private.
+- [RÉCOR](https://sigilsovereign.com/systems/recor/): Sovereign beneficial-ownership registry. Status: deployment in preparation. Source code: kept strictly private.
 - [APEX](https://sigilsovereign.com/systems/apex/): Anti-corruption intelligence for public procurement. Status: pre-deployment. Source code: kept strictly private.
 
 ## Scope of published status
@@ -73,7 +73,7 @@ Standards: OWASP, MITRE ATT&CK, NIST 800-115, PTES, PASTA. Status: pilot. Source
 
 RÉCOR is a sovereign beneficial-ownership registry designed for Cameroon, built to satisfy FATF Recommendations 24 and 25 and to export to the Beneficial Ownership Data Standard (BODS v0.4). It was fully demonstrated to, and acknowledged by, Open Ownership on 1 July 2026.
 
-Standards: FATF R.24, FATF R.25, BODS v0.4. Status: pre-deployment. Source code: kept strictly private.
+Standards: FATF R.24, FATF R.25, BODS v0.4. Status: deployment in preparation. Source code: kept strictly private.
 
 ### APEX
 
