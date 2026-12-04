@@ -111,8 +111,8 @@ export const routes = {
 
 export function statusLabel(status, lang) {
   const map = {
-    en: { "pre-deployment": "Pre-deployment", "design": "Design", "build": "Build", "pilot": "Pilot", "production": "Production" },
-    fr: { "pre-deployment": "Pré-déploiement", "design": "Conception", "build": "Construction", "pilot": "Pilote", "production": "Production" }
+    en: { "pre-deployment": "Pre-deployment", "deployment-in-preparation": "Deployment in preparation", "design": "Design", "build": "Build", "pilot": "Pilot", "production": "Production" },
+    fr: { "pre-deployment": "Pré-déploiement", "deployment-in-preparation": "Déploiement en préparation", "design": "Conception", "build": "Construction", "pilot": "Pilote", "production": "Production" }
   };
   return (map[lang] && map[lang][status]) || status;
 }

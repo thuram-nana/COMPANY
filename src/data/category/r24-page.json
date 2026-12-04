@@ -96,7 +96,7 @@
     "h": "The honest limits",
     "paras": [
      "Two limits deserve plain statement. First, Recommendation 24 is assessed at the level of jurisdictions, not software. The FATF and its regional bodies evaluate countries through mutual evaluations; no software product is, or can be, certified as “Recommendation 24 compliant”. A registry system is assessed <em>against</em> the Recommendation, in the context of a country’s laws, obligations, enforcement, and institutions — none of which a vendor supplies. Good machinery can make a country’s compliance achievable; it cannot make it automatic.",
-     "Second, RÉCOR is pre-deployment. “Designed to satisfy” is a claim about engineering — the strongest claim we make, and the way we make claims generally is set out in <a href=\"/doctrine/\">our doctrine</a>. What a deployed register achieves is decided by the institution that operates it and the jurisdiction that governs it, which is exactly where the Recommendation places the responsibility."
+     "Second, RÉCOR’s deployment is still in preparation. “Designed to satisfy” is a claim about engineering — the strongest claim we make, and the way we make claims generally is set out in <a href=\"/doctrine/\">our doctrine</a>. What a deployed register achieves is decided by the institution that operates it and the jurisdiction that governs it, which is exactly where the Recommendation places the responsibility."
     ]
    }
   ],
@@ -212,7 +212,7 @@
     "h": "Les limites, dites honnêtement",
     "paras": [
      "Deux limites méritent d’être énoncées sans détour. D’abord, la recommandation 24 s’évalue à l’échelle des juridictions, non des logiciels. Le GAFI et ses organismes régionaux évaluent les pays par des évaluations mutuelles ; aucun logiciel n’est, ni ne peut être, certifié « conforme à la recommandation 24 ». Un système de registre est évalué <em>contre</em> la recommandation, dans le contexte des lois, des obligations, de l’application et des institutions d’un pays — rien de tout cela n’étant fourni par un éditeur. Une bonne machinerie peut rendre la conformité d’un pays atteignable ; elle ne peut pas la rendre automatique.",
-     "Ensuite, RÉCOR est en pré-déploiement. « Conçu pour satisfaire » est une affirmation d’ingénierie — la plus forte que nous formulions, et notre manière de formuler des affirmations est exposée dans <a href=\"/fr/methode/\">notre méthode</a>. Ce qu’un registre déployé accomplit se décide par l’institution qui l’exploite et la juridiction qui le gouverne — exactement là où la recommandation place la responsabilité."
+     "Ensuite, le déploiement de RÉCOR est encore en préparation. « Conçu pour satisfaire » est une affirmation d’ingénierie — la plus forte que nous formulions, et notre manière de formuler des affirmations est exposée dans <a href=\"/fr/methode/\">notre méthode</a>. Ce qu’un registre déployé accomplit se décide par l’institution qui l’exploite et la juridiction qui le gouverne — exactement là où la recommandation place la responsabilité."
     ]
    }
   ],

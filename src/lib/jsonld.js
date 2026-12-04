@@ -127,6 +127,7 @@ export function statusTerms(f) {
     ["Design", "Requirements and architecture defined; not yet built."],
     ["Build", "Under active construction."],
     ["Pre-deployment", "Built and internally verified; not yet deployed with a client organization."],
+    ["Deployment in preparation", "Built and demonstrated; the objective and areas of work for its deployment have been agreed, and deployment is being prepared."],
     ["Pilot", "Running with a client organization under a bounded, agreed pilot."],
     ["Production", "Operating as a live institutional deployment."]
   ];
